@@ -1,0 +1,10 @@
+-- Init script to demonstrate connectivity
+CREATE DATABASE IF NOT EXISTS app_db;
+USE app_db;
+CREATE TABLE IF NOT EXISTS sample (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(255) NOT NULL
+);
+
+INSERT INTO sample (name) VALUES ('hello'), ('world');
+
